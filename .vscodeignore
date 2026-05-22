@@ -1,0 +1,11 @@
+src/
+tsconfig.json
+README.md
+*.md
+node_modules/typescript/**
+node_modules/@types/**
+.github/
+.gitignore
+.DS_Store
+*.log
+.vscode/

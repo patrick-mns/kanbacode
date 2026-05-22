@@ -1,0 +1,57 @@
+{
+  "name": "kanbacode",
+  "displayName": "KanbaCode",
+  "description": "Kanban board backed by a Markdown file with live updates.",
+  "version": "0.0.1",
+  "publisher": "patrick-mns",
+  "icon": "assets/kanbacode-icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/patrick-mns/kanbacode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/patrick-mns/kanbacode/issues"
+  },
+  "homepage": "https://github.com/patrick-mns/kanbacode#readme",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "kanban",
+    "markdown",
+    "board",
+    "tasks",
+    "productivity"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "kanbacode.createBoard",
+        "title": "KanbaCode: Create Board"
+      },
+      {
+        "command": "kanbacode.openBoard",
+        "title": "KanbaCode: Open Board"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package:vsix": "npx @vscode/vsce package",
+    "publish:marketplace": "npx @vscode/vsce publish",
+    "install:vsix": "code --install-extension ./kanbacode-0.0.1.vsix --force"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.9.1",
+    "@types/node": "^22.15.21",
+    "@types/vscode": "^1.100.0",
+    "typescript": "^5.8.3"
+  }
+}
